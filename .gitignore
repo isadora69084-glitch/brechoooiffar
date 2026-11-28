@@ -1,0 +1,32 @@
+
+# Configurações locais
+.env
+.env.*
+!.env.example
+
+# Dependências instaladas localmente
+/vendor/
+
+# Arquivos temporários do CodeIgniter
+/writable/cache/*
+!/writable/cache/index.html
+
+/writable/logs/*
+!/writable/logs/index.html
+
+/writable/session/*
+!/writable/session/index.html
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# Fotos enviadas pelos usuários
+/public/uploads/produtos/*
+!/public/uploads/produtos/index.html
+
+# Git
+.DS_Store
+Thumbs.db

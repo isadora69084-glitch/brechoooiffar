@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#e9ecef"/>
+<g fill="none" stroke="#adb5bd" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+<path d="M220 170l-120 70 40 60 55-25v185h210V275l55 25 40-60-120-70c-10 30-35 45-80 45s-70-15-80-45z"/>
+</g>
+<text x="300" y="545" font-family="Arial" font-size="30" text-anchor="middle" fill="#868e96">Sem foto</text>
+</svg>
