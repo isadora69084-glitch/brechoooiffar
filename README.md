@@ -147,3 +147,7 @@ O vídeo apresenta o funcionamento do Brechó Online e demonstra suas principais
 O vídeo apresenta o funcionamento do Brechó Online e demonstra suas principais funcionalidades, incluindo cadastro e autenticação de usuários, vitrine de produtos, gerenciamento de anúncios, área administrativa e recuperação de senha.
 
 **Assistir à demonstração:** [https://drive.google.com/file/d/1h_-5qkRpykt59ALVdk9ABwfe0Sl9nBPD/view?usp=sharing]
+
+## Avaliação recebida
+
+[Visualizar ficha de avaliação (PDF)](https://drive.google.com/file/d/1mZD22Rj2MZ8QJdKwxwgJaAcukBVKDXtI/view?usp=sharing)
